@@ -1,7 +1,7 @@
 # 几个vim的常用指令
 ## 三种模式：
 	命令行模式，末行模式，编辑模式。切换方式见图
-![Vim三种模式切换](https://github.com/darkcell-yao/Linux_BasicLearn/blob/learn_vim/vim%E4%B8%89%E6%A8%A1%E5%BC%8F%E5%88%87%E6%8D%A2.png)
+[vim三种模式切换](https://github.com/darkcell-yao/Linux_BasicLearn/blob/learn_vim/vim%E4%B8%89%E6%A8%A1%E5%BC%8F%E5%88%87%E6%8D%A2.png)
 
 ## 位置切换：
 	文档首行首字母: gg 
